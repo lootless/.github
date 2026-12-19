@@ -9,7 +9,7 @@ Instead of promising a wall that stops every attack, Lootless is built so that c
 npm install lootless
 ```
 
-| | |
+| Part | What it does |
 |---|---|
 | **Framework** | Schemas on every input, auto-escaped HTML, signed sessions, CSRF and host checks on by default |
 | **Isolation** (experimental) | Handlers run in per-request sandboxes (WebAssembly, process, or cell tier) that hold only that request's capability |
