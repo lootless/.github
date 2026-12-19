@@ -1,15 +1,9 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./logo-dark.svg">
-    <img src="./logo-light.svg" alt="Lootless: a fox asleep in an empty box" width="240">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.png">
+  <img src="./hero-light.png" alt="Lootless. Get breached. Lose nothing. A secure-by-default web framework and isolation layer for Node.js." width="100%">
+</picture>
 
-# Lootless
-
-**Get breached. Lose nothing.**
-
-A secure-by-default web framework and isolation layer for Node.js. Instead of promising a wall that stops every attack, Lootless is built so that code execution gained through a bug reaches as little as possible: no secrets, no network, and only the capability of the request it runs in.
+Instead of promising a wall that stops every attack, Lootless is built so that code execution gained through a bug reaches as little as possible: no secrets, no network, and only the capability of the request it runs in.
 
 ```bash
 npm install lootless
