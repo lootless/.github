@@ -12,7 +12,7 @@ For anything larger than a small fix, open an issue or a discussion first, so we
 
 ## Setting up
 
-Lootless needs Node 24 or later and has no npm dependencies.
+Lootless needs Node 22.19 or later (or Node 24 or later) and has no npm dependencies.
 
 ```bash
 git clone https://github.com/lootless/lootless.git
@@ -39,4 +39,4 @@ Public text (code comments, docs, commit messages, pull requests) is in English.
 
 ## Code of conduct
 
-Be respectful and assume good faith. Harassment and personal attacks are not tolerated in issues, discussions, or pull requests.
+Be respectful and assume good faith. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md); report conduct problems to the address it gives.
