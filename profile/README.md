@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./logo-dark.svg">
+    <img src="./logo-light.svg" alt="Lootless: a fox asleep in an empty box" width="240">
+  </picture>
+</p>
+
 # Lootless
 
 **Get breached. Lose nothing.**
