@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./hero-dark.png">
-  <img src="./hero-light.png" alt="Lootless. Get breached. Lose nothing. A secure-by-default web framework and isolation layer for Node.js." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lootless/.github/main/profile/hero-dark.png">
+  <img src="https://raw.githubusercontent.com/lootless/.github/main/profile/hero-light.png" alt="Lootless. Get breached. Lose nothing. A secure-by-default web framework and isolation layer for Node.js." width="100%">
 </picture>
 
 Instead of promising a wall that stops every attack, Lootless is built so that code execution gained through a bug reaches as little as possible: no secrets, no network, and only the capability of the request it runs in.
